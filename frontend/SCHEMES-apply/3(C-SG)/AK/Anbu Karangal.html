@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Anbu Karangal Scheme</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <style>
+      body {
+        background: #bab1cf4d;
+        padding-bottom: 40px;
+      }
+
+      /* Simple Box Header */
+      .simple-header {
+        background: linear-gradient(135deg, #522da8f1);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        border: 2px solid #fffffff1;
+        padding: 18px;
+        font-size: 30px;
+        border-radius: 12px;
+        margin-bottom: 25px;
+        color: #ffffff;
+        font-weight: 700;
+      }
+
+      /* Images */
+      .scheme-img {
+        border-radius: 15px;
+        height: 220px;
+        width: 100%;
+        object-fit: cover;
+        transition: 0.4s ease;
+      }
+
+      /* Hover Effect */
+      .scheme-img:hover {
+        transform: scale(1.07);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Section Titles */
+      .highlight-title {
+        color: #512da8;
+        font-weight: 600;
+        margin-top: 25px;
+      }
+
+      .TN-link-btn {
+        padding: 0px 10px; /* controls height & width */
+        border-radius: 15px;
+        font-weight: 600;
+        font-size: 12px; /* adjust text size */
+        text-decoration: none;
+        transition: 0.4s ease;
+        border: 2px solid #a086dc;
+        color: #512da8;
+        background: #522da83b;
+        display: inline-block; /* important for proper sizing */
+        cursor: pointer;
+      }
+
+      .TN-link-btn:hover {
+        background: #522da8d2;
+        color: white;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        transform: scale(1.07);
+      }
+
+      /* MEDIA QUERY */
+      @media (max-width: 992px) {
+        .scheme-img {
+          height: 180px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .scheme-card {
+          padding: 20px;
+        }
+
+        .scheme-img {
+          height: 160px;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .scheme-img {
+          height: 140px;
+        }
+      }
+
+      a {
+        color: #512da8;
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      /* Where to Apply? */
+      .highlight-title1 i {
+        color: #5c45c28c;
+        font-size: 32px;
+        vertical-align: -3%;
+      }
+
+      .highlight-title1 {
+        color: #512da8;
+        font-weight: 600;
+        margin-top: 25px;
+      }
+
+      /* Process to Apply */
+      .highlight-title2 {
+        color: #512da8;
+        font-weight: 600;
+        margin-top: 25px;
+      }
+
+      .highlight-title2 i {
+        font-size: 40px;
+        vertical-align: -3%;
+      }
+
+      /* Blinking Bulb Animation */
+      .blink-bulb {
+        animation: bulbBlink 1.2s infinite;
+      }
+
+      /* Keyframes */
+      @keyframes bulbBlink {
+        0% {
+          opacity: 1;
+          transform: scale(1);
+          text-shadow: 0 0 5px #ffc107;
+        }
+        50% {
+          opacity: 0.6;
+          transform: scale(1.1);
+          text-shadow: 0 0 20px #ffc107;
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1);
+          text-shadow: 0 0 5px #ffc107;
+        }
+      }
+
+      /* IMPORTANT LINKS */
+      .highlight-title3 i {
+        color: #5c45c28c;
+        font-size: 40px;
+        vertical-align: -12%;
+      }
+
+      .highlight-title3 {
+        color: #512da8;
+        font-weight: 600;
+        margin-top: 25px;
+      }
+
+      /* DOCUMENTS */
+      .highlight-title4 i {
+        color: #5c45c28c;
+        font-size: 29px;
+        vertical-align: 0%;
+      }
+
+      .highlight-title4 {
+        color: #512da8;
+        font-weight: 600;
+        margin-top: 25px;
+      }
+
+      /* BENEFIT */
+      .highlight-title5 i {
+        color: #5c45c28c;
+        font-size: 30px;
+        vertical-align: -9%;
+      }
+
+      .highlight-title5 {
+        color: #512da8;
+        font-weight: 600;
+        margin-top: 25px;
+      }
+
+      /* ONLINE APPLICATION */
+      .highlight-title6 i {
+        color: #5c45c28c;
+        font-size: 33px;
+        vertical-align: -7%;
+      }
+
+      .highlight-title6 {
+        color: #512da8;
+        font-weight: 600;
+        margin-top: 25px;
+      }
+
+      /* TITLE-icon */
+      .simple-header i {
+        color: #ffffff77;
+        font-size: 40px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container-fluid px-md-5 my-5">
+      <div class="scheme-wrapper">
+        <!-- TITLE -->
+        <div class="simple-header text-center">🤝🏻 Anbu Karangal Scheme</div>
+
+        <br />
+
+        <!-- 4 IMAGES -->
+        <div class="row mb-4">
+          <div class="col-md-3 col-6 mb-3">
+            <img src="images/image1.jpg" class="scheme-img" />
+          </div>
+          <div class="col-md-3 col-6 mb-3">
+            <img src="images/image2.jpg" class="scheme-img" />
+          </div>
+          <div class="col-md-3 col-6 mb-3">
+            <img src="images/image3.jpg" class="scheme-img" />
+          </div>
+          <div class="col-md-3 col-6 mb-3">
+            <img src="images/image4.jpg" class="scheme-img" />
+          </div>
+        </div>
+
+        <!-- DESCRIPTION -->
+        <p class="text-muted">
+          The Anbu Karangal Scheme is a welfare initiative launched by the
+          Government of Tamil Nadu in 2024 to provide compassionate care and
+          support to vulnerable individuals lacking family or social support.
+          The scheme focuses on ensuring dignity, security, and social inclusion
+          for people facing distressing life situations.
+        </p>
+
+        <!-- KEY FACTS -->
+        <h3 class="fw-bold mt-3">Key Facts</h3>
+        <ul>
+          <li><strong>Launched By:</strong> Government of Tamil Nadu</li>
+          <li><strong>Launch Year:</strong> 2024</li>
+          <li>
+            <strong>Primary Beneficiaries:</strong> Destitute elderly, abandoned
+            individuals, and persons with disabilities
+          </li>
+          <li>
+            <strong>Implementing Agencies:</strong> District Social Welfare
+            Offices and local bodies
+          </li>
+          <li>
+            <strong>Core Focus:</strong> Shelter, rehabilitation, and social
+            reintegration
+          </li>
+        </ul>
+
+        <hr />
+
+        <!-- WHERE TO APPLY -->
+        <h3 class="highlight-title1">
+          <i class="bi bi-geo-alt me-2"></i>Where to Apply?
+        </h3>
+        <p>
+          Applications can be submitted through the District Social Welfare
+          Offices or concerned local government authorities in Tamil Nadu.
+        </p>
+
+        <hr />
+
+        <!-- PROCESS TO APPLY -->
+        <h3 class="highlight-title2">
+          <i class="bi bi-lightbulb-fill blink-bulb text-warning me-2"></i
+          >Process to Apply
+        </h3>
+        <ul>
+          <li>
+            Visit the nearest District Social Welfare Office or local body
+            office.
+          </li>
+          <li>Collect and fill the prescribed application form.</li>
+          <li>Submit required documents for verification.</li>
+          <li>Officials assess eligibility and verify details.</li>
+          <li>
+            Approved beneficiaries receive shelter/support services or financial
+            assistance.
+          </li>
+        </ul>
+
+        <hr />
+
+        <!-- IMPORTANT LINKS -->
+        <h3 class="highlight-title3">
+          <i class="bi bi-link-45deg me-1"></i>Applying Links
+        </h3>
+        <ul>
+          <li>
+            Tamil Nadu Government Official Portal :-
+            <a href="https://www.tn.gov.in" target="_blank">
+              <button class="TN-link-btn">click here</button>
+            </a>
+          </li>
+
+          <li>
+            Department of Social Welfare and Women Empowerment :-
+            <a href="https://www.tnsocialwelfare.tn.gov.in" target="_blank">
+              <button class="TN-link-btn">click here</button>
+            </a>
+          </li>
+
+          <li>
+            Tamil Nadu e-Sevai Portal :-
+            <a href="https://www.tnesevai.tn.gov.in" target="_blank">
+              <button class="TN-link-btn">click here</button>
+            </a>
+          </li>
+        </ul>
+
+        <hr />
+
+        <!-- REQUIRED DOCUMENTS -->
+        <h3 class="highlight-title4">
+          <i class="bi bi-file-earmark-text-fill"></i> Required Documents
+        </h3>
+        <ul>
+          <li>Aadhaar Card</li>
+          <li>Income Certificate</li>
+          <li>Residence Proof</li>
+          <li>Disability Certificate (if applicable)</li>
+          <li>Bank Account Details</li>
+        </ul>
+
+        <hr />
+
+        <!-- BENEFIT -->
+        <h3 class="highlight-title5">
+          <i class="bi bi-cash-coin benefit-icon me-2"></i>Benefit
+        </h3>
+        <ul>
+          <li>Temporary Shelter Support</li>
+          <li>Rehabilitation and Care Services</li>
+          <li>Social Reintegration Assistance</li>
+          <li>Financial / Institutional Support (as applicable)</li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>

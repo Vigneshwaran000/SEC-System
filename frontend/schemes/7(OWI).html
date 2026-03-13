@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Other Welfare Initiatives</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+/* Header */
+.page-header {
+  background: #ffd64feb;
+  height: 140px;
+  padding: 30px;
+  color: #ffffff;
+}
+
+.page-header h1 {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.page-header p {
+  font-size: 16px;
+}
+
+/* Scheme Card */
+.scheme-card {
+  width: 100%;
+  min-height: 420px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* Centered Scheme Title */
+.scheme-title {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: #512da8;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.scheme-title::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background-color: #ffd64f;
+  margin: 6px auto 0;
+  border-radius: 2px;
+}
+
+/* Card Typography */
+.scheme-card h6 {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.scheme-card ul {
+  padding-left: 18px;
+  font-size: 14px;
+}
+
+/* Button */
+.btn-primary {
+  background-color: #3d1f91ac;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #512da8;
+}
+
+/* Keep button always at bottom */
+.scheme-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.scheme-card .btn {
+  margin-top: auto;
+}
+
+/* Slight 3D tilt */
+
+.scheme-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.scheme-card:hover {
+  transform: perspective(800px) translateY(-8px) rotateX(4deg);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.3);
+}
+
+/* /////////// */
+/* media query */
+/*/////////////*/
+
+@media (max-width: 480px) {
+
+  /* Header */
+  .site-header {
+    height: auto;
+    padding: 10px;
+  }
+
+  .logo img {
+    max-width: 220px;
+  }
+
+  .auth-buttons {
+    margin-top: 10px;
+  }
+
+  /* Toggle Menu */
+  .toggle {
+    top: 12px;
+    left: 12px;
+  }
+
+  /* Sidebar */
+  .sidebar {
+    width: 240px;
+  }
+
+  /* Carousel */
+  .carousel-img {
+    height: 180px;
+    object-fit: cover;
+  }
+
+  /* Schemes & Scholarships main buttons */
+  .box-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .box {
+    width: 100%;
+    height: 120px;
+  }
+
+  /* Schemes & Scholarships radial layouts */
+  .schemes-layout,
+  .Scholarships-layout {
+    width: 100%;
+    height: auto;
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .left-buttons,
+  .right-buttons {
+    position: static;
+    gap: 15px;
+  }
+
+  .center-logo {
+    position: static;
+    width: 120px;
+    height: 120px;
+    font-size: 48px;
+    margin: 20px 0;
+  }
+
+  .scheme-btn,
+  .Scholarships-btn {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  /* Cards */
+  .scheme-card {
+    min-height: auto;
+  }
+
+  /* Footer */
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .logo img {
+    max-width: 320px;
+  }
+
+  .carousel-img {
+    height: 260px;
+    object-fit: cover;
+  }
+
+  .box-container {
+    gap: 30px;
+  }
+
+  .box {
+    width: 260px;
+    height: 140px;
+  }
+
+  .schemes-layout,
+  .Scholarships-layout {
+    width: 100%;
+    height: auto;
+  }
+
+  .left-buttons,
+  .right-buttons {
+    gap: 40px;
+  }
+
+  .scheme-btn,
+  .Scholarships-btn {
+    width: 280px;
+  }
+
+  .center-logo {
+    width: 150px;
+    height: 150px;
+    font-size: 60px;
+  }
+
+  .footer-container {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 1024px) {
+
+  .schemes-layout,
+  .Scholarships-layout {
+    width: 95%;
+  }
+
+  .scheme-btn,
+  .Scholarships-btn {
+    width: 300px;
+  }
+
+  .center-logo {
+    width: 170px;
+    height: 170px;
+    font-size: 70px;
+  }
+
+  .carousel-img {
+    height: 320px;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="page-header text-center">
+  <h1>Other Welfare Initiatives</h1>
+  <p>Tamil Nadu Government Initiatives</p>
+</header>
+
+<!-- SCHEMES SECTION -->
+<div class="container my-5">
+  <div class="row justify-content-center g-4">
+
+    <!-- Scheme 1 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card scheme-card h-100">
+        <div class="card-body">
+
+          <h5 class="scheme-title">
+            Micro, Small & Medium Enterprises (MSME) Supports
+          </h5>
+
+          <p>
+            Assistance to small industries to promote growth, entrepreneurship, and employment.
+          </p>
+
+          <h6>Eligibility Criteria (Simplified)</h6>
+          <ul>
+            <li>Registered MSME unit</li>
+            <li>Business located in Tamil Nadu</li>
+            <li>Valid UDYAM registration</li>
+          </ul>
+
+          <h6>Benefits</h6>
+          <ul>
+            <li>Financial assistance and subsidies</li>
+            <li>Support for technology upgradation</li>
+            <li>Employment generation incentives</li>
+          </ul>
+
+          <h6>Required Documents</h6>
+          <ul>
+            <li>Aadhaar Card</li>
+            <li>UDYAM Registration Certificate</li>
+            <li>Bank Account Details</li>
+            <li>Business Proof Documents</li>
+          </ul>
+
+          <a href="../Schemes-(Ec)/7(OWI)/eligibility-msme-supports.html" class="btn btn-primary w-100">
+            Check Eligibility
+          </a>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Scheme 2 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card scheme-card h-100">
+        <div class="card-body">
+
+          <h5 class="scheme-title">
+            Assistance for Differently-Abled Citizens
+          </h5>
+
+          <p>
+            Monthly personal support payments for persons with disabilities to improve quality of life.
+          </p>
+
+          <h6>Eligibility Criteria (Simplified)</h6>
+          <ul>
+            <li>Person with benchmark disability</li>
+            <li>Tamil Nadu resident</li>
+            <li>Valid disability certificate</li>
+          </ul>
+
+          <h6>Benefits</h6>
+          <ul>
+            <li>Monthly financial assistance (e.g., ₹1,000)</li>
+            <li>Social security support</li>
+          </ul>
+
+          <h6>Required Documents</h6>
+          <ul>
+            <li>Aadhaar Card</li>
+            <li>Disability Certificate</li>
+            <li>Bank Passbook</li>
+            <li>Residence Proof</li>
+          </ul>
+
+          <a href="../Schemes-(Ec)/7(OWI)/eligibility-differently-abled.html" class="btn btn-primary w-100">
+            Check Eligibility
+          </a>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Scheme 3 -->
+    <div class="col-md-6 col-lg-4">
+  <div class="card scheme-card h-100">
+    <div class="card-body">
+
+      <h5 class="scheme-title text-center">
+        Widow / Destitute Women Pension Scheme
+      </h5>
+
+      <p class="card-text text-center">
+        Provides monthly pension support to widows and destitute women
+        without regular income in Tamil Nadu.
+      </p>
+
+      <h6>Eligibility Criteria</h6>
+      <ul>
+        <li>Widow or destitute woman</li>
+        <li>Tamil Nadu resident</li>
+        <li>No regular source of income</li>
+        <li>Aadhaar & bank account available</li>
+      </ul>
+
+      <h6>Benefits</h6>
+      <ul>
+        <li>Monthly pension through DBT</li>
+      </ul>
+
+      <h6>Required Documents</h6>
+      <ul>
+        <li>Death certificate of husband (for widows)</li>
+        <li>Aadhaar Card</li>
+        <li>Bank Passbook</li>
+      </ul>
+
+      <a href="../Schemes-(Ec)/7(OWI)/eligibility-widow-destitute-pension.html"class="btn btn-primary w-100">
+         Check Eligibility
+      </a>
+
+    </div>
+  </div>
+</div>
+
+
+  </div>
+</div>
+
+</body>
+</html>

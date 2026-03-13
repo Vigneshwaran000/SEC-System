@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Children & Special Groups Schemes</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+/* Header */
+.page-header {
+  background: #ffd64feb;
+  height: 140px;
+  padding: 30px;
+  color: #ffffff;
+}
+
+.page-header h1 {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.page-header p {
+  font-size: 16px;
+}
+
+/* Scheme Card */
+.scheme-card {
+  width: 100%;
+  min-height: 420px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.scheme-title {
+  text-align: center;
+  font-size: 17px;
+  font-weight: 700;
+  color: #512da8;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.scheme-title::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background-color: #ffd64f;
+  margin: 6px auto 0;
+  border-radius: 2px;
+}
+
+
+/* Card Typography */
+.scheme-card h5 {
+  color: #512da8;
+  font-weight: bold;
+}
+
+.scheme-card h6 {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.scheme-card ul {
+  padding-left: 18px;
+  font-size: 14px;
+}
+
+/* Button */
+.btn-primary {
+  background-color: #3d1f91ac;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #512da8;
+}
+
+/* Keep button always at bottom */
+.scheme-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.scheme-card .btn {
+  margin-top: auto;
+}
+
+/* Slight 3D tilt */
+
+.scheme-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.scheme-card:hover {
+  transform: perspective(800px) translateY(-8px) rotateX(4deg);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.3);
+}
+
+/* /////////// */
+/* media query */
+/*/////////////*/
+
+@media (max-width: 480px) {
+
+  /* Header */
+  .site-header {
+    height: auto;
+    padding: 10px;
+  }
+
+  .logo img {
+    max-width: 220px;
+  }
+
+  .auth-buttons {
+    margin-top: 10px;
+  }
+
+  /* Toggle Menu */
+  .toggle {
+    top: 12px;
+    left: 12px;
+  }
+
+  /* Sidebar */
+  .sidebar {
+    width: 240px;
+  }
+
+  /* Carousel */
+  .carousel-img {
+    height: 180px;
+    object-fit: cover;
+  }
+
+  /* Schemes & Scholarships main buttons */
+  .box-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .box {
+    width: 100%;
+    height: 120px;
+  }
+
+  /* Schemes & Scholarships radial layouts */
+  .schemes-layout,
+  .Scholarships-layout {
+    width: 100%;
+    height: auto;
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .left-buttons,
+  .right-buttons {
+    position: static;
+    gap: 15px;
+  }
+
+  .center-logo {
+    position: static;
+    width: 120px;
+    height: 120px;
+    font-size: 48px;
+    margin: 20px 0;
+  }
+
+  .scheme-btn,
+  .Scholarships-btn {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  /* Cards */
+  .scheme-card {
+    min-height: auto;
+  }
+
+  /* Footer */
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .logo img {
+    max-width: 320px;
+  }
+
+  .carousel-img {
+    height: 260px;
+    object-fit: cover;
+  }
+
+  .box-container {
+    gap: 30px;
+  }
+
+  .box {
+    width: 260px;
+    height: 140px;
+  }
+
+  .schemes-layout,
+  .Scholarships-layout {
+    width: 100%;
+    height: auto;
+  }
+
+  .left-buttons,
+  .right-buttons {
+    gap: 40px;
+  }
+
+  .scheme-btn,
+  .Scholarships-btn {
+    width: 280px;
+  }
+
+  .center-logo {
+    width: 150px;
+    height: 150px;
+    font-size: 60px;
+  }
+
+  .footer-container {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 1024px) {
+
+  .schemes-layout,
+  .Scholarships-layout {
+    width: 95%;
+  }
+
+  .scheme-btn,
+  .Scholarships-btn {
+    width: 300px;
+  }
+
+  .center-logo {
+    width: 170px;
+    height: 170px;
+    font-size: 70px;
+  }
+
+  .carousel-img {
+    height: 320px;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="page-header text-center">
+  <h1>Children & Special Groups Schemes</h1>
+  <p>Tamil Nadu Government Initiatives</p>
+</header>
+
+<!-- SCHEMES SECTION -->
+<div class="container my-5">
+  <div class="row justify-content-center g-4">
+
+    <!-- Scheme 1 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card scheme-card h-100">
+        <div class="card-body">
+          <h5 class="scheme-title">Anbu Karangal Scheme</h5>
+          <p>₹2,000 monthly assistance for orphaned children to prevent school dropouts.</p>
+
+          <h6>Eligibility Criteria</h6>
+          <ul>
+            <li>Orphaned child</li>
+            <li>Tamil Nadu resident</li>
+            <li>School-going child</li>
+          </ul>
+
+          <h6>Benefits</h6>
+          <ul>
+            <li>₹2,000 per month</li>
+          </ul>
+
+          <h6>Required Documents</h6>
+          <ul>
+            <li>Aadhaar Card</li>
+            <li>Parents Death Certificate</li>
+            <li>School Certificate</li>
+          </ul>
+
+          <a href="../Schemes-(Ec)/3(C&SG)/eligibility-anbu-karangal.html" class="btn btn-primary w-100">
+            Check Eligibility
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scheme 2 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card scheme-card h-100">
+        <div class="card-body">
+          <h5 class="scheme-title">Girl Child Protection Scheme</h5>
+          <p>Financial support to protect and educate the girl child.</p>
+
+          <h6>Eligibility Criteria</h6>
+          <ul>
+            <li>Girl child from eligible family</li>
+            <li>Tamil Nadu resident</li>
+            <li>Income criteria applicable</li>
+          </ul>
+
+          <h6>Benefits</h6>
+          <ul>
+            <li>Deposit-based financial assistance</li>
+          </ul>
+
+          <h6>Required Documents</h6>
+          <ul>
+            <li>Birth Certificate</li>
+            <li>Aadhaar Card</li>
+            <li>Income Certificate</li>
+          </ul>
+
+          <a href="../Schemes-(Ec)/3(C&SG)/eligibility-girl-child-protection.html" class="btn btn-primary w-100">
+            Check Eligibility
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scheme 3 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card scheme-card h-100">
+        <div class="card-body">
+          <h5 class="scheme-title">Old Age Pension Scheme</h5>
+          <p>Monthly pension support for senior citizens.</p>
+
+          <h6>Eligibility Criteria</h6>
+          <ul>
+            <li>Age 60 years and above</li>
+            <li>Tamil Nadu resident</li>
+            <li>No regular income</li>
+          </ul>
+
+          <h6>Benefits</h6>
+          <ul>
+            <li>Monthly pension amount</li>
+          </ul>
+
+          <h6>Required Documents</h6>
+          <ul>
+            <li>Aadhaar Card</li>
+            <li>Age Proof</li>
+            <li>Bank Passbook</li>
+          </ul>
+
+          <a href="../Schemes-(Ec)/3(C&SG)/eligibility-old-age-pension.html" class="btn btn-primary w-100">
+            Check Eligibility
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

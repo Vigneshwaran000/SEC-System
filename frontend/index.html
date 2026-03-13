@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SEC – Smart Eligibility Checking System</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+    <!-- Menu Toggle (LEFT) -->
+
+    <div class="toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <ul>
+        <li><a href="index.html"><i class="bi bi-house-door-fill"></i> Home</a></li>
+        <li><a href="schemes.html"><i class="fas fa-landmark"></i> Schemes</a></li>
+        <li><a href="scholarships.html"><i class="fas fa-graduation-cap"></i> Scholarships</a></li>
+        <li><a href="#"><i class="bi bi-patch-check-fill"></i> Eligibility Checker</a></li>
+        <li><a href="about-sec.html"><i class="bi bi-globe"></i> About SEC</a></li>
+        <li><a href="#"><i class="bi bi-telephone-fill"></i> Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <section class="content">
+      <header class="site-header">
+        <!-- Logo (CENTER) -->
+        <div class="logo">
+          <img src="image/Logo.png" alt="Logo" />
+        </div>
+
+        <!-- Login / Register Buttons (RIGHT) -->
+        <div class="auth-buttons" id="authArea">
+          <!-- Login Button -->
+          <a
+            href="Login - Register/Login_Signup Form.html"
+            class="auth-btn login-btn"
+            id="loginBtn"
+          >
+            Login / Register
+          </a>
+
+          <!-- Username + Logout -->
+          <div
+            id="userArea"
+            style="display: none; align-items: center; gap: 10px"
+          >
+            <span id="usernameDisplay" style="font-weight: 600"></span>
+            <button class="auth-btn login-btn" id="logoutBtn">Logout</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- //////// -->
+      <!-- CAROUSEL -->
+      <!-- //////// -->
+
+      <div class="container my-5">
+        <div
+          id="mainCarousel"
+          class="carousel slide carousel-fade"
+          data-bs-ride="carousel"
+          data-bs-interval="3000"
+        >
+          <!-- Indicators -->
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#mainCarousel"
+              data-bs-slide-to="0"
+              class="active"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#mainCarousel"
+              data-bs-slide-to="1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#mainCarousel"
+              data-bs-slide-to="2"
+            ></button>
+          </div>
+
+          <!-- Slides -->
+          <div class="carousel-inner rounded shadow">
+            <div class="carousel-item active">
+              <img
+                src="image/Slide 1.png"
+                class="d-block w-100"
+                alt="Slide 1"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="image/Slide 2.png"
+                class="d-block w-100"
+                alt="Slide 2"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="image/Slide 3.png"
+                class="d-block w-100"
+                alt="Slide 3"
+              />
+            </div>
+          </div>
+
+          <!-- Controls -->
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#mainCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#mainCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- ///////// -->
+      <!-- S & S BOX -->
+      <!-- ///////// -->
+
+      <div class="box-container">
+        <!-- Schemes -->
+        <a href="schemes.html" class="box-link">
+          <div class="box schemes">
+            <i class="fas fa-landmark"></i>
+            <span>Schemes</span>
+          </div>
+        </a>
+
+        <!-- Scholarships -->
+        <a href="scholarships.html" class="box-link">
+          <div class="box scholarships">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Scholarships</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- ////// -->
+      <!-- FOOTER -->
+      <!-- ////// -->
+
+      <footer class="site-footer">
+        <div class="footer-container">
+          <!-- About -->
+          <div class="footer-section">
+            <h4>SEC Portal</h4>
+            <p>
+              Smart Eligibility Checking System helps citizens find suitable
+              Government Schemes and Scholarships easily.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="schemes.html">Schemes</a></li>
+              <li><a href="scholarships.html">Scholarships</a></li>
+              <li><a href="#">Eligibility Checker</a></li>
+            </ul>
+          </div>
+
+          <!-- Government Info -->
+          <div class="footer-section">
+            <h4>Government Links</h4>
+            <ul>
+              <li>
+                <a href="https://www.tn.gov.in/" target="_blank"
+                  >Official Tamil Nadu Government Portal</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://ssp24-25.tnega.org/institute/all_schemes.html"
+                  target="_blank"
+                  >Tamil Nadu Scholarship Portal</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.tn.gov.in/scheme_beneficiary_list.php?id=MTk="
+                  target="_blank"
+                  >Tamil Nadu Schemes Portal</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: support@secportal.in</p>
+            <p>Helpline: 1800-XXX-XXXX</p>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+          © 2026 SEC – Smart Eligibility Checking System | All Rights Reserved
+        </div>
+      </footer>
+    </section>
+
+    <script>
+      function checkEligibility() {
+        const income = document.getElementById("income").value;
+        const gender = document.getElementById("gender").value;
+
+        fetch("http://localhost:5000/check-eligibility", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            income: income,
+            gender: gender,
+          }),
+        })
+          .then((response) => response.json())
+          .then((data) => {
+            document.getElementById("result").innerHTML = data.message;
+          })
+          .catch((error) => {
+            console.error("Error:", error);
+          });
+      }
+
+      const toggle = document.querySelector(".toggle");
+      const sidebar = document.querySelector(".sidebar");
+
+      toggle.onclick = function () {
+        toggle.classList.toggle("active");
+        sidebar.classList.toggle("active");
+      };
+      document.addEventListener("DOMContentLoaded", function () {
+        const user = localStorage.getItem("user");
+
+        const loginBtn = document.getElementById("loginBtn");
+        const userArea = document.getElementById("userArea");
+        const usernameDisplay = document.getElementById("usernameDisplay");
+        const logoutBtn = document.getElementById("logoutBtn");
+
+        if (user) {
+          const userData = JSON.parse(user);
+
+          // Hide login button
+          loginBtn.style.display = "none";
+
+          // Show user area
+          userArea.style.display = "flex";
+        }
+
+        logoutBtn.addEventListener("click", function () {
+          localStorage.removeItem("user");
+          alert("Logged out successfully!");
+          window.location.reload();
+        });
+      });
+    </script>
+  </body>
+</html>

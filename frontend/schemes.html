@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TNGWS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+
+
+@media (max-width: 768px) {
+
+  /* Fix body gap */
+  html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  /* Header */
+  .schemes-header {
+    height: auto;
+    padding: 16px 10px;
+  }
+
+  .schemes-header h1 {
+    font-size: 22px;
+    line-height: 1.3;
+    margin: 0;
+  }
+
+  /* Main layout becomes vertical */
+  .schemes-layout {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+
+  /* Remove absolute positioning */
+  .left-buttons,
+  .right-buttons {
+    position: static;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+  }
+
+  /* Center logo on top */
+  .center-logo {
+    position: static;
+    transform: none;
+    width: 100px;
+    height: 100px;
+    font-size: 40px;
+    margin-bottom: 20px;
+    order: -1;
+  }
+
+  /* Buttons full width */
+  .scheme-btn,
+  .Scholarships-btn {
+    width: 90%;
+    max-width: 320px;
+    height: auto;
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+
+  /* Bottom button behaves normally */
+  .bottom-btn {
+    position: static;
+    margin-top: 10px;
+  }
+
+  /* Hover scaling disabled on mobile */
+  .scheme-btn:hover,
+  .Scholarships-btn:hover {
+    transform: none;
+  }
+}
+
+</style>
+<body>
+
+  <!-- Schemes Header -->
+  <section class="schemes-header">
+    <h1>Tamil Nadu Government Welfare Schemes</h1>
+  </section>
+
+  <div class="schemes-layout">
+
+  <!-- Left Buttons -->
+  <div class="left-buttons">
+    <div>
+      <a href="schemes/1(W&SW).html">
+         <button class="scheme-btn"><i class="fas fa-female"></i> Women & Social Welfare</button>
+      </a>
+    </div>
+    <div>
+      <a href="schemes/3(C&SG).html">
+         <button class="scheme-btn"><i class="fas fa-child"></i> Children & Special Groups</button>
+      </a>
+    </div>
+    <div>
+      <a href="schemes/5(R&ID).html">
+         <button class="scheme-btn"><i class="fas fa-tractor"></i> Rural & Infrastructure Development</button>
+      </a>
+    </div>
+  </div>
+
+  <!-- Center Logo -->
+  <div class="schemes-logo center-logo">
+    <i class="fas fa-landmark"></i>
+  </div>
+
+  <!-- Right Buttons -->
+  <div class="right-buttons">
+    <div>
+      <a href="schemes/2(E&YE).html">
+         <button class="scheme-btn"><i class="fas fa-user-graduate"></i> Education & Youth Empowerment</button>
+      </a>
+    </div>
+    <div>
+      <a href="schemes/4(E&E).html">   
+         <button class="scheme-btn"><i class="fas fa-briefcase"></i> Employment & Entrepreneurship</button>
+      </a>
+    </div>
+    <div>
+      <a href="schemes/6(E&SI).html">
+         <button class="scheme-btn"><i class="fas fa-school"></i> Education & School Infrastructure</button>
+      </a>
+    </div>
+  </div>
+
+  <!-- Bottom Center Button -->
+   <div>
+    <a href="schemes/7(OWI).html">
+       <button class="scheme-btn bottom-btn"><i class="fas fa-hands-helping"></i> Other Welfare Initiatives</button>
+    </a>
+   </div>
+</div>
+
+
+</body>
+</html>

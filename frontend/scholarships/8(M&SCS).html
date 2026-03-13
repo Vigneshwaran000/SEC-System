@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Minority & Special Category Scholarships</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+/* Header */
+.page-header {
+  background: #6eabda;
+  height: 140px;
+  padding: 30px;
+  color: #ffffff;
+}
+
+.page-header h1 {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.page-header p {
+  font-size: 16px;
+}
+
+/* Card 3D hover animation */
+.scheme-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  width: 100%;
+  min-height: 440px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.scheme-card:hover {
+  transform: perspective(800px) translateY(-8px) rotateX(4deg);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.3);
+  cursor: pointer;
+}
+
+/* Centered Scheme Title */
+.scheme-title {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: #512da8;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.scheme-title::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background-color: #ffd64f;
+  margin: 6px auto 0;
+  border-radius: 2px;
+}
+
+/* Card Typography */
+.scheme-card h6 {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.scheme-card ul {
+  padding-left: 18px;
+  font-size: 14px;
+}
+
+/* Button */
+.btn-primary {
+  background-color: #3d1f91ac;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #512da8;
+}
+
+/* Keep button always at bottom */
+.scheme-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.scheme-card .btn {
+  margin-top: auto;
+}
+
+/* /////////// */
+/* media query */
+/*/////////////*/
+
+@media (max-width: 480px) {
+
+  /* Header */
+  .page-header {
+    height: auto;
+    padding: 20px 15px;
+  }
+
+  .page-header h1 {
+    font-size: 20px;
+  }
+
+  .page-header p {
+    font-size: 13px;
+  }
+
+  /* Cards */
+  .scheme-card {
+    min-height: auto;
+    border-radius: 10px;
+  }
+
+  .scheme-title {
+    font-size: 14px;
+  }
+
+  .scheme-title::after {
+    width: 40px;
+  }
+
+  .scheme-card h6 {
+    font-size: 13px;
+  }
+
+  .scheme-card ul {
+    font-size: 13px;
+    padding-left: 16px;
+  }
+
+  /* Button */
+  .btn-primary {
+    font-size: 13px;
+    padding: 9px;
+  }
+}
+
+@media (max-width: 1024px) {
+
+  .page-header h1 {
+    font-size: 28px;
+  }
+
+  .page-header p {
+    font-size: 15px;
+  }
+
+  .scheme-card {
+    min-height: 420px;
+  }
+}
+
+
+
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="page-header text-center">
+  <h1>Minority & Special Category Scholarships</h1>
+  <p>Tamil Nadu & Central Government Scholarship Schemes</p>
+</header>
+
+<!-- SCHEMES SECTION -->
+<div class="container my-5">
+  <div class="row justify-content-center g-4">
+
+    <!-- Scheme 1 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card scheme-card h-100">
+        <div class="card-body">
+
+          <h5 class="scheme-title">
+            Minority Scholarship (Muslim / Christian / Sikh / Jain)
+          </h5>
+
+          <p>
+            Financial assistance for minority community students studying in schools and colleges.
+          </p>
+
+          <h6>Eligibility Criteria (Simplified)</h6>
+          <ul>
+            <li>Student from Muslim / Christian / Sikh / Jain community</li>
+            <li>School or college student</li>
+            <li>Tamil Nadu / India resident</li>
+          </ul>
+
+          <h6>Benefits</h6>
+          <ul>
+            <li>Tuition fee assistance</li>
+            <li>Maintenance allowance</li>
+          </ul>
+
+          <h6>Required Documents</h6>
+          <ul>
+            <li>Aadhaar Card</li>
+            <li>Minority Community Certificate</li>
+            <li>School / College Bonafide Certificate</li>
+            <li>Bank Account Details</li>
+          </ul>
+
+          <a href="../Scholarships-(EC)/8(M&SCS)/eligibility-minority-scholarship.html" class="btn btn-primary w-100">
+            Check Eligibility
+          </a>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Scheme 2 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card scheme-card h-100">
+        <div class="card-body">
+
+          <h5 class="scheme-title">
+            Merit-cum-Means Scholarship
+          </h5>
+
+          <p>
+            Scholarship support for minority students pursuing professional courses.
+          </p>
+
+          <h6>Eligibility Criteria (Simplified)</h6>
+          <ul>
+            <li>Minority community student</li>
+            <li>Professional course (Engineering / Medical / Law / etc.)</li>
+            <li>Merit and income criteria applicable</li>
+          </ul>
+
+          <h6>Benefits</h6>
+          <ul>
+            <li>Course fee reimbursement</li>
+            <li>Maintenance allowance</li>
+          </ul>
+
+          <h6>Required Documents</h6>
+          <ul>
+            <li>Aadhaar Card</li>
+            <li>Minority Certificate</li>
+            <li>Income Certificate</li>
+            <li>College Bonafide Certificate</li>
+            <li>Bank Account Details</li>
+          </ul>
+
+          <a href="../Scholarships-(EC)/8(M&SCS)/eligibility-merit-cum-means.html" class="btn btn-primary w-100">
+            Check Eligibility
+          </a>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Scheme 3 -->
+    <div class="col-md-6 col-lg-4">
+  <div class="card scheme-card h-100">
+    <div class="card-body">
+
+      <h5 class="scheme-title text-center">
+        Scholarships for Differently-abled Students<br>
+        <small>(Special Category)</small>
+      </h5>
+
+      <p class="card-text text-center">
+        Provides educational assistance to students with disabilities
+        to promote inclusive and equal education opportunities.
+      </p>
+
+      <h6>Eligibility Criteria</h6>
+      <ul>
+        <li>Disability of 40% or above</li>
+        <li>Valid Disability Certificate</li>
+        <li>Studying in School or College</li>
+        <li>Tamil Nadu resident</li>
+      </ul>
+
+      <h6>Benefits</h6>
+      <ul>
+        <li>Fee reimbursement</li>
+        <li>Maintenance allowance</li>
+        <li>Special educational aids (if applicable)</li>
+      </ul>
+
+      <h6>Required Documents</h6>
+      <ul>
+        <li>Disability Certificate</li>
+        <li>Aadhaar Card</li>
+        <li>School / College Bonafide Certificate</li>
+        <li>Bank Passbook</li>
+      </ul>
+
+      <a href="../Scholarships-(EC)/8(M&SCS)/eligibility-differently-abled-general.html"
+         class="btn btn-primary w-100 mt-2">
+        Check Eligibility
+      </a>
+
+    </div>
+  </div>
+</div>
+
+
+  </div>
+</div>
+
+</body>
+</html>
